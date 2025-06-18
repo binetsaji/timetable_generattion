@@ -36,6 +36,7 @@ To run the React project locally:
 
 * Make sure you have [Node.js](https://nodejs.org/) and npm installed.
 * This project uses [Vite](https://vitejs.dev/) as the development server (if applicable).
+* Working Model:- https://chipper-dusk-8b959c.netlify.app/
 
 ---
 
