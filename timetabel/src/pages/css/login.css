@@ -1,0 +1,73 @@
+/* Center the login card on the page */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f0f2f5; /* Light gray background for contrast */
+}
+
+/* Style the login card */
+.login-card {
+  background-color: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading typography */
+.login-heading {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+/* Subtitle typography */
+.login-subtitle {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+/* Google sign-in button */
+.google-button {
+  background-color: #4285f4; /* Google blue */
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 100%;
+}
+
+.google-button:hover {
+  background-color: #357ae8; /* Darker blue on hover */
+}
+
+/* Error message styling */
+.error-message {
+  color: #d32f2f; /* Red for errors */
+  font-size: 0.875rem;
+  margin-top: 1rem;
+}
+
+/* Loading message styling */
+.loading-message {
+  font-size: 1rem;
+  color: #666;
+  margin-top: 1rem;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 480px) {
+  .login-card {
+    padding: 1.5rem;
+    max-width: 90%;
+  }
+}
